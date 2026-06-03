@@ -1,2 +1,3 @@
 # JARV-1308 smoke sentinel
 # The Jarvis claude_code runtime appends a line per smoke run below this header.
+smoke run d8752778-8bee-4a5b-8940-d1a1ac8d3700 at 2026-06-03T19:58:32Z
